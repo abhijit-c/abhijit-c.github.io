@@ -1,0 +1,8 @@
+---
+title: "Talk at Tufts CAMS"
+date: 2026-11-30
+description: "I spoke at the Tufts Computational and Applied Math Seminar (CAMS) on *Problems Are Rarely Hard Everywhere: Variable Projection in Modern Computational Mathematics*. Here are the [slides](/assets/pdf/slides_cams2026.pdf)."
+---
+
+I spoke at the Tufts Computational and Applied Math Seminar (CAMS) on *Problems Are Rarely Hard Everywhere: Variable Projection in Modern Computational Mathematics*.
+Here are the [slides](/assets/pdf/slides_cams2026.pdf).

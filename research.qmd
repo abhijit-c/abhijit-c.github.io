@@ -7,6 +7,10 @@ Sometimes I feel like a mathematical golden retriever.
 Tell me about your favorite research area, and I'll find myself enjoying it too.
 But, in my field, computational uncertainty quantification, I've begun converging on an idea I've grown more and more excited about.
 
+::: {.callout-note appearance="simple"}
+For the most recent overview of what I'm working on, see the [slides](assets/pdf/slides_cams2026.pdf) from my November 2026 talk at the Tufts Computational and Applied Math Seminar, *Problems Are Rarely Hard Everywhere: Variable Projection in Modern Computational Mathematics*.
+:::
+
 In particular, I want to understand how to design algorithms for modern inverse problems with **highly informative, data-driven, priors**.
 Although popular in its own right, I think the machine learning community has largely focused instead on learning the dynamics from data.
 That is, neural surrogates, reduced basis, etc.
